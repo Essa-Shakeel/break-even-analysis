@@ -1,0 +1,14 @@
+{
+  "name": "break-even-analysis",
+  "version": "1.0.0",
+  "description": "Units and revenue you need to break even or hit a profit target, with a CVP chart.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/break-even-analysis/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

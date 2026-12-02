@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Break-even units and revenue from fixed costs and the contribution margin",
+    "Units needed for a target monthly profit",
+    "Margin of safety in units and as a share of expected volume",
+    "Revenue and total cost chart with the break-even revenue marked",
+    "Flags a price at or below variable cost instead of showing a meaningless number"
+  ],
+  "how": "Contribution margin is `price - variable cost per unit`. Break-even units are `fixed costs / contribution margin`, and target units are `(fixed costs + target profit) / contribution margin`. Margin of safety is `expected units - break-even units`.",
+  "topics": ["break-even", "small-business", "cost-volume-profit", "pricing", "business-finance"]
+}

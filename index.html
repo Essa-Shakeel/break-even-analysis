@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" style="--accent:#0e7490">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Break-Even Analysis · Free Open-Source Calculator</title>
+<meta name="description" content="Units and revenue you need to break even or hit a profit target, with a CVP chart.">
+<meta property="og:title" content="Break-Even Analysis">
+<meta property="og:description" content="Units and revenue you need to break even or hit a profit target, with a CVP chart.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://essa-shakeel.github.io/break-even-analysis/">
+<meta property="og:image" content="https://essa-shakeel.github.io/break-even-analysis/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://essa-shakeel.github.io/break-even-analysis/assets/og.png">
+<meta name="theme-color" content="#0e7490">
+<meta name="author" content="Essa Shakeel">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e7490'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="https://essa-shakeel.github.io/finance-100/">Finance 100</a>
+  <span class="tag">#68 · Business & Freelance</span>
+  <a class="gh" href="https://github.com/Essa-Shakeel/break-even-analysis">View source on GitHub</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Break-Even Analysis</h1>
+    <p class="lead">Units and revenue you need to break even or hit a profit target, with a CVP chart.</p>
+  </section>
+
+  <div class="grid">
+    <form id="inputs" class="card" autocomplete="off" onsubmit="return false">
+      <h2>Your numbers</h2>
+      <label class="field"><span>Fixed costs per month ($)</span><input type="number" name="fixed" value="4850" min="0" step="any"><small>Rent, insurance, software, wages that do not change with volume.</small></label>
+      <div class="row">
+        <label class="field"><span>Price per unit ($)</span><input type="number" name="price" value="12.50" min="0" step="any"></label>
+        <label class="field"><span>Variable cost per unit ($)</span><input type="number" name="variable" value="4.10" min="0" step="any"><small>Ingredients, packaging, delivery.</small></label>
+      </div>
+      <label class="field"><span>Target profit per month ($)</span><input type="number" name="target" value="3000" min="0" step="any"></label>
+      <label class="field"><span>Expected units per month</span><input type="number" name="units" value="800" min="0" step="any"></label>
+    </form>
+    <section id="results" class="card" aria-live="polite">
+      <h2>Results</h2>
+      <div id="kpis" class="kpis"></div>
+      <p class="note" id="verdict"></p>
+      <div id="table"></div>
+      <h3>Cost-volume-profit</h3>
+      <div class="chart"><canvas id="chart" role="img" aria-label="Line chart of revenue and total cost against units sold, with a dashed break-even revenue line where they cross"></canvas></div>
+    </section>
+  </div>
+
+  <section class="card how">
+    <h2>How it works</h2>
+    <p>The contribution margin is what each unit leaves after its variable cost: <code>price - variable cost</code>. Dividing fixed costs by it gives the units you must sell to cover costs: <code>break-even units = fixed costs / contribution margin</code>. Multiply by the price for break-even revenue.</p>
+    <p>To reach a profit target, add the target to fixed costs first: <code>target units = (fixed costs + target profit) / contribution margin</code>. The margin of safety is how far your expected volume sits above break-even, in units and as a share of that volume.</p>
+    <p>The chart plots revenue (<code>price x units</code>) and total cost (<code>fixed costs + variable cost x units</code>). The dashed line marks break-even revenue, where the two lines cross.</p>
+    <p>If the price is at or below the variable cost, each unit loses money or adds nothing, so no volume breaks even. The tool says so instead of showing a number. The model assumes one price and one variable cost, and a flat fixed cost across the whole range of volume.</p>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  Built by <a href="https://www.essashakeel.com">Essa Shakeel</a> ·
+  <a href="https://github.com/Essa-Shakeel/break-even-analysis">Source code (MIT)</a> ·
+  Part of <a href="https://essa-shakeel.github.io/finance-100/">Finance 100</a>, 100 free open-source money tools.<br>
+  Educational tool, not financial advice. Runs 100% in your browser: nothing you type is sent anywhere.
+</div></footer>
+</body>
+</html>
